@@ -53,6 +53,7 @@ const titleId = useId()
       </div>
     </div>
 
-    <hr class="title-text-icon__hr" />
+      <hr class="title-text-icon__hr" />
   </section>
+
 </template>
