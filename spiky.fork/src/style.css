@@ -526,16 +526,115 @@ text-align: left;
   }
   }
 
-  .tcontainer{
-    
-    h3 {
-  font-size: 50px;
-  font-family: Instrument Sans, sans-serif;
-  font-weight: 200;
-  color: var(--text-h);
-    }
+  }
 
+.title-text-icon {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 24px 32px 26px;
+  background-color: #f1f8f4;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: 100% 100%;
+}
+
+.title-text-icon__inner {
+  width: min(100%, 1434px);
+  margin: 0 auto;
+}
+
+.title-text-icon__title {
+  margin: 0;
+  color: #050505;
+   font-family: Instrument Sans, sans-serif;
+  font-size: clamp(2rem, 3vw, 2.75rem);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  text-align: center;
+}
+
+.title-text-icon__content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: clamp(48px, 8vw, 140px);
+  margin-top: clamp(58px, 6vw, 76px);
+}
+
+.title-text-icon__content--icon-first {
+  grid-template-columns: auto minmax(0, 1fr);
+}
+
+.title-text-icon__content--icon-first .title-text-icon__icon {
+  grid-column: 1;
+  grid-row: 1;
+  margin-right: 0;
+  margin-left: clamp(12px, 4vw, 82px);
+}
+
+.title-text-icon__content--icon-first .title-text-icon__text {
+  grid-column: 2;
+  grid-row: 1;
+  text-align: center;
+}
+
+.title-text-icon__text {
+  color: #333;
+  font-size: 0.8 rem; 
+  line-height: 1.18;
+  text-align: center;
+  white-space: pre-line;
+}
+
+.title-text-icon__icon {
+  display: block;
+  width: clamp(132px, 14vw, 178px);
+  height: auto;
+  margin-right: clamp(12px, 4vw, 82px);
+}
+
+.title-text-icon__hr {
+  width: 100%;
+  height: 4px;
+  margin: 32px 0 0;
+  border: 0;
+  border-radius: 999px;
+  background-color: #266e49;
+}
+
+@media (max-width: 760px) {
+  .title-text-icon {
+    padding: 36px 22px;
   }
+
+  .title-text-icon__content {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 36px;
+    margin-top: 40px;
   }
+
+  .title-text-icon__content--icon-first .title-text-icon__icon,
+  .title-text-icon__content--icon-first .title-text-icon__text {
+    grid-column: 1;
+  }
+
+  .title-text-icon__content--icon-first .title-text-icon__icon {
+    grid-row: 1;
+  }
+
+  .title-text-icon__content--icon-first .title-text-icon__text {
+    grid-row: 2;
+  }
+
+  .title-text-icon__text {
+    line-height: 1.4;
+  }
+
+  .title-text-icon__icon {
+    width: 140px;
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
   
-
